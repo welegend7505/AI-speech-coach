@@ -1,0 +1,24 @@
+# secrets
+.env
+*_token.txt
+
+# python
+__pycache__/
+*.pyc
+
+# runtime artifacts
+uploads/
+output/
+server.log
+
+# local virtualenv
+.venv/
+
+# heavy local model binaries (piper voices)
+models/
+
+# logs
+*.log
+
+# test-run artifacts
+test_users.txt

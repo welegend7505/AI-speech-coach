@@ -1,0 +1,13 @@
+# AI Speech Practice Coach - backend dependencies
+# Phase 0
+faster-whisper
+librosa
+requests
+pronouncing
+nltk
+fastapi
+uvicorn
+python-multipart
+soundfile
+# Phase 11
+supabase

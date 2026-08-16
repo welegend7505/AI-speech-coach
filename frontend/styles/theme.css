@@ -1,0 +1,43 @@
+/* Design tokens - calm, warm, encouraging. Never clinical.
+   Tailwind v4 @theme: each --color-* becomes a utility (bg-primary etc.). */
+@theme {
+  /* surfaces */
+  --color-cream: #f8f6f1;        /* page background - warm off-white */
+  --color-card: #ffffff;
+  --color-sand: #e7e1d6;         /* warm border */
+
+  /* ink */
+  --color-ink: #2d2a26;          /* primary text - warm near-black */
+  --color-ink-soft: #6f6862;     /* secondary text */
+
+  /* primary: soft teal */
+  --color-primary: #2f8f83;
+  --color-primary-deep: #25746a;
+  --color-primary-tint: #e2f0ee;
+
+  /* feedback tones: soft green = good, warm amber = needs work */
+  --color-sprout: #3e8e5c;
+  --color-sprout-tint: #e6f3eb;
+  --color-honey: #b45309;
+  --color-honey-tint: #fdf3e3;
+
+  /* true system errors only */
+  --color-ember: #b3423a;
+  --color-ember-tint: #fbeae8;
+
+  /* type + shape */
+  --font-sans: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+  --radius-card: 1rem;
+}
+
+body {
+  background: var(--color-cream);
+  color: var(--color-ink);
+}
+
+/* gentle pulsing dot for the recording state (calm, not alarming) */
+@keyframes calm-pulse {
+  0%, 100% { transform: scale(1); opacity: 0.85; }
+  50% { transform: scale(1.12); opacity: 1; }
+}
+.animate-calm-pulse { animation: calm-pulse 2s ease-in-out infinite; }
